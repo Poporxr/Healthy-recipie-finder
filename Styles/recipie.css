@@ -27,6 +27,9 @@ footer {
   padding-left: 20px;
   padding-bottom: 20px;
 }
+.footer-text{
+  font-weight: 600;
+}
 .social-icons{
   display: flex;
   gap: 30px;
@@ -79,68 +82,68 @@ footer {
 
 /* RECIPIE CARDS STYLES*/
 
-      .recipies {
-        display: grid;
-        grid-template-columns: 0.5fr 0.5fr 0.5fr;
-        align-items: center;
-        justify-items: center;
-        row-gap: 1.6rem;
-      }
-      .servings {
-        display: flex;
-        align-items: center;
-        gap: 2px;
-        color: #395852;
-      }
-      .servings-ctn {
-        display: flex;
-        gap: 20px;
-        flex-wrap: wrap;
-        margin-bottom: 20px;
-        
-      }
-      .View-btn {
-        padding: 0.75rem 7.85rem;
-        background-color: #163a34;
-        color: white;
-        border-radius: 20px;
-        font-weight: 600;
-        cursor: pointer;
-      }
-      .card {
-        display: flex;
-        flex-direction: column;
-        border-radius: 10px;
-        padding: 10px;
-        background-color: white;
-        width: 350px;
-        height: 35.3rem;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
-        transition: all 0.25s ease;
-      }
-      .card:hover {
-        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
-        transform: translateY(-3px);
-      }
-      .card-image {
-        width: 99.5%;
-        object-fit: cover;
-        display: block;
-        transition: transform .35s ease;
-        border-radius: 10px;
-        cursor: pointer;
-      }
-      .card-image:hover {
+    .recipies {
+      display: grid;
+      grid-template-columns: 0.5fr 0.5fr 0.5fr;
+      align-items: center;
+      justify-items: center;
+      row-gap: 1.6rem;
+    }
+    .servings {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      color: #395852;
+    }
+    .servings-ctn {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      
+    }
+    .View-btn {
+      padding: 0.75rem 7.85rem;
+      background-color: #163a34;
+      color: white;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+      padding: 10px;
+      background-color: white;
+      width: 350px;
+      height: 35.3rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      transition: all 0.25s ease;
+    }
+    .card:hover {
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+      transform: translateY(-3px);
+    }
+    .card-image {
+      width: 99.5%;
+      object-fit: cover;
+      display: block;
+      transition: transform .35s ease;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .card-image:hover {
       transform: scale(1.04);
     }
-      .card-title{
-        font-weight: bold;
-        font-size: 1.1rem;
-        margin-top: 10px;
-        margin-bottom: 10px;
-        color: #163a34
-      }
-      .card-text{
-        margin-top: 0;
-        color: #395852;
-      }
+    .card-title{
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      color: #163a34
+    }
+    .card-text{
+      margin-top: 0;
+      color: #395852;
+    }
