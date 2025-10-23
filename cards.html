@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: #f6f5f1;
+        font-family: sans-serif;
+      }
+      .recipies {
+        display: grid;
+        grid-template-columns: 0.5fr 0.5fr 0.5fr;
+        align-items: center;
+        justify-items: center;
+        row-gap: 1.6rem;
+      }
+      .servings {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        color: #395852;
+      }
+      .servings-ctn {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+        
+      }
+      .View-btn {
+        padding: 0.75rem 7.85rem;
+        background-color: #163a34;
+        color: white;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: white;
+        width: 350px;
+        height: 35.3rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        transition: all 0.25s ease;
+      }
+      .card:hover {
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+        transform: translateY(-3px);
+      }
+      .card-image {
+        width: 99.5%;
+        object-fit: cover;
+        display: block;
+        transition: transform .35s ease;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+      .card-image:hover {
+      transform: scale(1.04);
+    }
+      .card-title{
+        font-weight: bold;
+        font-size: 1.1rem;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        color: #163a34
+      }
+      .card-text{
+        margin-top: 0;
+        color: #395852;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="recipies">
+      <div class="card">
+        <div>
+          <img class="card-image" src="Images/mediterranean-chickpea-salad-large.webp">
+        </div>
+        <div > 
+          <h3 class="card-title">Mediterranean Chickpea Salad</h3>
+          <p class="card-text">A refreshing, protein-packed salad tossed in a lemon-olive oil dressing</p>
+        </div>
+        <div class="servings-ctn">
+          <a class="servings">
+            <img src="SVGs/icon-servings.svg">Servings: 2</a>
+          <a class="servings">
+            <img src="SVGs/icon-prep-time.svg">Prep: 10 mins</a>
+          <a class="servings">
+            <img src="SVGs/icon-cook-time.svg">Cook: 0 min
+          </a>
+        </div>
+        <div >
+          <a class="View-btn">View Recipie</a>
+        </div>
+    </div>
+        <div class="card">
+      <div>
+        <img class="card-image" src="Images/avocado-tomato-wholegrain-toast-large.webp">
+      </div>
+      <div > 
+        <h3 class="card-title">Avocado & Tomato Wholegrain Toast
+        </h3>
+        <p class="card-text">Creamy avocado spread over toasted wholegrain bread, topped with juicy tomatoes.</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: 1</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: 5 mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: 5 min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn">View Recipie</a>
+      </div>
+    </div>
+        <div class="card">
+      <div>
+        <img class="card-image" src="Images/salmon-asparagus-large.webp">
+      </div>
+      <div > 
+        <h3 class="card-title">One-Pan Lemon Garlic Salmon with As</h3>
+        <p class="card-text">A 15-minute weeknight dinner of flaky salmon and tender asparagus.</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: 2</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: 5 mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: 12 min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn">View Recipie</a>
+      </div>
+    </div>   
+     <div class="card">
+      <div>
+        <img class="card-image" src="Images/quinoa-veggie-bowl-large.webp">
+      </div>
+      <div > 
+        <h3 class="card-title">Quinoa Veggie Power Bowl</h3>
+        <p class="card-text">A balanced bowl of fluffy quinoa, roasted veggies and healthy fats</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: 2</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: 10 mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: 15 min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn">View Recipie</a>
+      </div>
+    </div>
+          <div class="card">
+        <div>
+          <img class="card-image" src="Images/sweet-potato-tacos-large.webp">
+        </div>
+        <div > 
+          <h3 class="card-title">Sweet Potato Black Bean Tacos</h3>
+          <p class="card-text">Smoky roasted sweet potatoes and black beans tucked into warm tortillas.</p>
+        </div>
+        <div class="servings-ctn">
+          <a class="servings">
+            <img src="SVGs/icon-servings.svg">Servings: 3</a>
+          <a class="servings">
+            <img src="SVGs/icon-prep-time.svg">Prep: 10 mins</a>
+          <a class="servings">
+            <img src="SVGs/icon-cook-time.svg">Cook: 15 min
+          </a>
+        </div>
+        <div >
+          <a class="View-btn">View Recipie</a>
+        </div>
+    </div>
+        <div class="card">
+      <div>
+        <img class="card-image" src="Images/greek-yogurt-large.webp">
+      </div>
+      <div > 
+        <h3 class="card-title">Greek Yogurt Berry Parfait</h3>
+        <p class="card-text">Layers of creamy yogurt, fresh berries and crunchy oats for a high-protein snack.</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: 1</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: 5 mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: 0 min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn">View Recipie</a>
+      </div>
+    </div>
+        <div class="card">
+      <div>
+        <img class="card-image" src="Images/lentil-soup-large.webp">
+      </div>
+      <div > 
+        <h3 class="card-title">Lentil & Spinach Soup</h3>
+        <p class="card-text">A hearty 30-minute soup rich in plant protein and iron.</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: 4</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: 10 mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: 20 min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn">View Recipie</a>
+      </div>
+    </div>   
+     <div class="card">
+      <div>
+        <img class="card-image" src="Images/banana-pancakes-large.webp">
+      </div>
+      <div > 
+        <h3 class="card-title">Banana Oat Pancakes</h3>
+        <p class="card-text">Flour-free pancakes sweetened naturally with ripe bananas</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: 2</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: 5 mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: 10 min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn">View Recipie</a>
+      </div>
+    </div>
+    </div>
+  </body>
+</html>

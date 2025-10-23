@@ -1,0 +1,146 @@
+body {
+  box-sizing: border-box;
+  font-family: sans-serif;
+  background-color: #f6f5f1;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.3rem;
+  padding-top: 10px;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+footer {
+  margin-top: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 20px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+}
+.social-icons{
+  display: flex;
+  gap: 30px;
+}
+.social-icons img {
+  cursor: pointer;
+}
+.mid_nav{
+  display: flex;
+  gap: 30px;
+}
+.mid_nav a{
+  cursor: pointer;
+}
+.mid_nav a:hover {
+  text-decoration: underline orangered  5px;
+}
+.nav_button {
+  padding: 20px 12px;
+  background-color: #163a34;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.hero_section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem 0px 4rem;
+  margin-bottom: 100px;
+}
+.hero_inner{
+  text-align: center;
+ 
+}
+.hero_title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 110%;
+  letter-spacing: -2px;
+  color: rgb(22, 58, 52);
+  margin-bottom: 0.75rem;
+}
+.hero_text{
+  font-size: 1.23rem;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+}
+
+
+/* RECIPIE CARDS STYLES*/
+
+      .recipies {
+        display: grid;
+        grid-template-columns: 0.5fr 0.5fr 0.5fr;
+        align-items: center;
+        justify-items: center;
+        row-gap: 1.6rem;
+      }
+      .servings {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        color: #395852;
+      }
+      .servings-ctn {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+        
+      }
+      .View-btn {
+        padding: 0.75rem 7.85rem;
+        background-color: #163a34;
+        color: white;
+        border-radius: 20px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: white;
+        width: 350px;
+        height: 35.3rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        transition: all 0.25s ease;
+      }
+      .card:hover {
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+        transform: translateY(-3px);
+      }
+      .card-image {
+        width: 99.5%;
+        object-fit: cover;
+        display: block;
+        transition: transform .35s ease;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+      .card-image:hover {
+      transform: scale(1.04);
+    }
+      .card-title{
+        font-weight: bold;
+        font-size: 1.1rem;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        color: #163a34
+      }
+      .card-text{
+        margin-top: 0;
+        color: #395852;
+      }
