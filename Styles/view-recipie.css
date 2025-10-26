@@ -1,0 +1,115 @@
+  body {
+    font-family: "Nunito", sans-serif;
+  }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.3rem;
+      padding-top: 10px;
+      margin-bottom: 0;
+    } 
+    hr {
+      width: 100%;
+      margin-bottom: 50px;
+      border-color: rgb(255, 251, 251);
+    }
+    .mid_nav{
+      display: flex;
+      gap: 30px;
+    }
+    .mid_nav a{
+    cursor: pointer;
+  }
+    .mid_nav a:hover {
+      text-decoration: underline orangered  5px;
+}
+    .start-btn,
+    .nav_button {
+      font-size: 1.3rem;
+      padding: 20px 12px;
+      background-color: #163a34;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    body {
+      font-family: sans-serif;
+    }
+    .servings {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      color: #395852;
+    }
+
+    .servings-ctn {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .card-textt {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: #395852;
+    }
+
+    .view-section {
+      display: flex;
+      justify-content: center;
+      gap: 70px;
+      margin-top: 20px;
+      width: 100%;
+    } 
+    .view {
+      font-size: 1.2rem;
+      padding-left: 25px;
+      color: #395852;
+      margin-bottom: 0;
+    }
+    .view-span {
+      color: #163a34;
+      font-weight: 600;
+    }
+    .view-left img {
+      width: 98%;
+      border-radius: 20px;
+    }
+    .view-left {
+      padding-left: 20px;
+      width: 50%;
+      margin: 0;
+    }
+    .view-right {
+      width: 50%;
+    }
+    .view-right h2 {
+      margin-top: 0;
+      color: #163a34;
+      font-size: 1.8rem;
+    }
+    .bullet-tittle {
+      color: #163a34;
+    }
+    .bullet-points {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      color: #395852;
+      margin-top: 10px;
+    }
+    .view-recipie {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-top: 30px;
+    }
+    .mid-hr {
+      width: 90%;
+      margin-top: 100px;
+      margin-bottom: 100px;
+    }
