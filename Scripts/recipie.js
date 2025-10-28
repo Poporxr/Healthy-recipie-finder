@@ -240,7 +240,7 @@ const viewRecipie = document.querySelectorAll('.js-view-recipie').forEach((butto
     const recipieId = button.dataset.recipieId;
       const selectedRecipie = recipies.find(recipie => recipie.Id === recipieId);
       localStorage.setItem('viewRecipie', JSON.stringify(selectedRecipie))
-      window.location.href = 'view-recipie.html'
+      window.location.href = `view-recipie.html?=${recipieId}`
   })
 });
 

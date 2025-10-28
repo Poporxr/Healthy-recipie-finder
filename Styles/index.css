@@ -43,11 +43,18 @@ hr {
   gap: 30px;
 }
 .mid_nav a{
+  font-weight: 500;
+  color: #395852;
+  text-decoration: none;
   cursor: pointer;
 }
 .mid_nav a:hover {
   text-decoration: underline orangered  5px;
 }
+.mid_nav a.active {
+  text-decoration: underline orangered  5px;
+}
+
 .start-btn,
 .nav_button {
   font-size: 1.3rem;

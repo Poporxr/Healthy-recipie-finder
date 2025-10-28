@@ -19,11 +19,17 @@
       gap: 30px;
     }
     .mid_nav a{
-    cursor: pointer;
-  }
+      font-weight: 500;
+      color: #395852;
+      text-decoration: none;
+      cursor: pointer;
+    }
     .mid_nav a:hover {
       text-decoration: underline orangered  5px;
-}
+    }
+    .mid_nav a.active {
+      text-decoration: underline orangered  5px;
+    }
     .start-btn,
     .nav_button {
       font-size: 1.3rem;
@@ -109,7 +115,14 @@
       margin-top: 30px;
     }
     .mid-hr {
-      width: 90%;
+      width: 96%;
       margin-top: 100px;
-      margin-bottom: 100px;
+      margin-bottom: px;
+    }
+    .more-recipies{
+      font-weight: 600;
+      color: #395852;
+      font-size: 2rem;
+      margin-left: 22px;
+      margin-top: 0;
     }

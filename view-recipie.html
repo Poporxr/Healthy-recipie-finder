@@ -13,12 +13,15 @@
 
    <nav>
       <div class="left_nav">
-        <img src="SVGs/logo.svg">
+        <a href="index.html">
+          <img src="SVGs/logo.svg">
+        </a>
+        
       </div>
-      <div class="mid_nav">
-        <a>Home</a>
+      <div class="mid_nav" class="active">
+        <a href="index.html">Home</a>
         <a>About</a>
-        <a>Recipies</a>
+        <a href="recipie.html" class="active">Recipies</a>
       </div>
       <div class="right_nav">
         <a href="recipie.html" class="nav_button">Browse Recipies</a>
@@ -131,7 +134,10 @@
     <hr class="mid-hr">
     </div>--->
   </section>
-   <div class="recipies js-recipies">
+  <section>
+    <h1 class="more-recipies">More Recipies</h1>
+<div class="recipies js-recipies">
+  
      <div class="card">
         <div>
           <img class="card-image" src="Images/mediterranean-chickpea-salad-large.webp">
@@ -150,7 +156,7 @@
           </a>
         </div>
         <div >
-          <a class="View-btn">View Recipie</a>
+          <a class="View-btn js-view-recipie">View Recipie</a>
         </div>
     </div>
         <div class="card">
@@ -172,7 +178,7 @@
         </a>
       </div>
       <div >
-        <a class="View-btn">View Recipie</a>
+        <a class="View-btn js-view-recipie">View Recipie</a>
       </div>
     </div>
         <div class="card">
@@ -193,10 +199,12 @@
         </a>
       </div>
       <div >
-        <a class="View-btn">View Recipie</a>
+        <a class="View-btn js-view-recipie">View Recipie</a>
       </div>
     </div>
   </div>
+  </section>
+  
   
       <footer>
       <div class="footer-text">Dev... by Popor ltd.</div>
@@ -212,7 +220,7 @@
         </a>
       </div>
     </footer>
-<script src="view-recipie.js"></script>
+<script type="module" src="Scripts/view-recipie.js"></script>
 </body>
 
 </html>
