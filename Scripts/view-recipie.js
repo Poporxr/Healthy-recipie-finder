@@ -1,4 +1,20 @@
-const savedRecipie = JSON.parse(localStorage.getItem('viewRecipie'))
+import  {recipies } from './recipie.js'
+
+
+/* LOADS savedRecipie FROM LOCAL STORAGE */ 
+
+const savedRecipie = JSON.parse(localStorage.getItem('viewRecipie'));
+
+/*GENERATES RANDOM RECIPIES */
+
+function getRandomRecipies (allRecipies, excludeId, count = 3) {
+  const filtered = allRecipies.filter(recipie => recipie.Id !== excludeId);
+  const shuffled = filtered.sort(() => Math.random() - 0.5);
+  return shuffled.slice(0, count)
+ 
+}
+
+
 
 /*const viewRecipieArray = [
   {
@@ -28,20 +44,22 @@ const savedRecipie = JSON.parse(localStorage.getItem('viewRecipie'))
     ]
   },
 ];*/
+
+/* checks if savedRecipie exists and the runs the code below */
 if (savedRecipie) {
   const recipie = savedRecipie;
 
-let viewRecipiesHTML = '';
+    let viewRecipiesHTML = '';
 
- 
-//viewRecipieArray.forEach((recipie) => {})
-
+    /* LOOPS THROUGH THE INGREDIENTS ARRAY AND GENERATES AND JOINS THE HTML */
     const ingredientsHTML = recipie.ingredients.map(item => `<a class="bullet-points">
       <img src="SVGs/icon-bullet-point.svg">
         ${item} 
     </a>`).join('');
 
-  const instructionsHTML = recipie.instructions.map(step => `<a class="bullet-points">
+
+    /* LOOPS THROUGH THE INSTRUCTIONS ARRAY AND GENERATES AND JOINS THE HTML */
+    const instructionsHTML = recipie.instructions.map(step => `<a class="bullet-points">
         <img src="SVGs/icon-bullet-point.svg">
         ${step}
       </a>`).join('');
@@ -94,9 +112,7 @@ let viewRecipiesHTML = '';
     `;
   
 
-const renderViewRecipieHTML = document.querySelector('.js-view-recipie')
-  .innerHTML = viewRecipiesHTML;
+    const renderViewRecipieHTML = document.querySelector('.js-view-recipie')
+      .innerHTML = viewRecipiesHTML;
 }
-  /*loops through the array and returns the objectof the passsed in id*/
-  //const recipie = recipies.find
-  //((recipie) => recipie.Id === Id )
+  

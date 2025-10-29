@@ -1,4 +1,4 @@
- const recipies = [
+export const recipies = [
   {
     Id: "e43638ce",
     image: "../Images/mediterranean-chickpea-salad-large.webp",

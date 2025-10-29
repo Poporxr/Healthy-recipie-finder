@@ -1,0 +1,160 @@
+body {
+  box-sizing: border-box;
+  font-family:"Nunito", sans-serif;
+  background-color: #f6f5f1;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.3rem;
+  padding-top: 10px;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+  padding-right: 20px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+}
+hr {
+  width: 93%;
+  margin-top: 100px;
+}
+.footer-text{
+  font-weight: 600;
+}
+.social-icons{
+  display: flex;
+  gap: 30px;
+}
+.mid_nav{
+  display: flex;
+  gap: 30px;
+}
+.mid_nav a{
+  font-weight: 500;
+  color: #395852;
+  text-decoration: none;
+  cursor: pointer;
+}
+.mid_nav a:hover {
+  text-decoration: underline orangered  5px;
+}
+.mid_nav a.active {
+  text-decoration: underline orangered  5px;
+}
+.start-btn,
+.nav_button {
+  font-size: 1.3rem;
+  padding: 20px 12px;
+  background-color: #163a34;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.mission-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  width: 100%;
+  gap: 30px;
+}
+.left-mission {
+  width: 45%;
+}
+.left-mission h2 {
+  color: #163a34;
+}
+.left-mission h1 {
+  color: #163a34;
+  font-size: 3rem;
+}
+.left-mission p {
+  color: #395852;
+  font-size: 1.3rem;
+  line-height: 1.8rem;
+}
+.right-mission {
+  width: 48%;
+}
+.right-mission img {
+  width: 98%;
+  border-radius: 20px;
+}
+
+
+.list-section {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 150px;
+}
+.left-list {
+  width: 30%;
+}
+.left-list h1 {
+  color: #163a34;
+  font-size: 2.7rem;
+}
+.right-list {
+  width: 60%;
+}
+.list-item {
+  display: flex;
+  gap: 30px;
+  flex-direction: row;
+}
+.item-right h2 {
+  color: #163a34;
+  margin-top: 5px;
+}
+.item-right p {
+  color: #395852;
+  font-size: 1.2rem;
+  line-height: 1.6rem;
+}
+
+.section-five {
+  position: relative;
+  margin-top: 200px;
+  background-color: #e0e6e3;
+  text-align: center;
+  border-radius: 16px;
+  padding: 6rem;
+  overflow: hidden;
+}
+.section-five::before {
+  position: absolute;
+  content: url(../SVGs/pattern-fork.svg);
+  top: 20px;
+  left: 0;
+  width: 300px;
+}
+.section-five::after {
+  position: absolute;
+  content: url(../SVGs/pattern-knife.svg);
+  top: 20px;
+  right: 25px;
+  width: 300px;
+}
+.section-five p {
+  margin-bottom: 50px;
+  color: #395852;
+  font-size: 1.3rem;
+}
+.section-five h2 {
+  color: rgb(22, 58, 52);
+  font-size: 2.8rem;
+}
