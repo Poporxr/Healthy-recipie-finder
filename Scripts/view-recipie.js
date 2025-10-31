@@ -2,19 +2,15 @@ import  {recipies } from './recipie.js'
 
 
 /* LOADS savedRecipie FROM LOCAL STORAGE */ 
-
 const savedRecipie = JSON.parse(localStorage.getItem('viewRecipie'));
 
 /*GENERATES RANDOM RECIPIES */
-
 function getRandomRecipies (allRecipies, excludeId, count = 3) {
   const filtered = allRecipies.filter(recipie => recipie.Id !== excludeId);
   const shuffled = filtered.sort(() => Math.random() - 0.5);
   return shuffled.slice(0, count)
  
 }
-
-
 
 /*const viewRecipieArray = [
   {
@@ -46,10 +42,12 @@ function getRandomRecipies (allRecipies, excludeId, count = 3) {
 ];*/
 
 /* checks if savedRecipie exists and the runs the code below */
+
+ let viewRecipiesHTML = '';
 if (savedRecipie) {
   const recipie = savedRecipie;
 
-    let viewRecipiesHTML = '';
+   
 
     /* LOOPS THROUGH THE INGREDIENTS ARRAY AND GENERATES AND JOINS THE HTML */
     const ingredientsHTML = recipie.ingredients.map(item => `<a class="bullet-points">
@@ -78,7 +76,7 @@ if (savedRecipie) {
       </div>
       <div class="view-right">
         <div>
-          <h2 >
+          <h2 class="card-title">
             ${recipie.name}
           </h2>
           <p class="card-textt">
@@ -111,8 +109,46 @@ if (savedRecipie) {
     </div>
     `;
   
-
-    const renderViewRecipieHTML = document.querySelector('.js-view-recipie')
-      .innerHTML = viewRecipiesHTML;
+    
+    const renderViewRecipieHTML = document.querySelector('.js-view-recipie').innerHTML = viewRecipiesHTML;
 }
+  const randomRecipies = getRandomRecipies(recipies, savedRecipie?.Id) 
+ 
+  let randomHTML = '';
+  randomRecipies.forEach(recipie => {
+    randomHTML  += `
+    <div class="card">
+      <div>
+        <img class="card-image" src="${recipie.image}">
+      </div>
+      <div > 
+        <h3 class="card-title">
+        ${recipie.name}
+        </h3>
+        <p class="card-text">${recipie.description}</p>
+      </div>
+      <div class="servings-ctn">
+        <a class="servings">
+          <img src="SVGs/icon-servings.svg">Servings: ${recipie.servings}</a>
+        <a class="servings">
+          <img src="SVGs/icon-prep-time.svg">Prep: ${recipie.prep} mins</a>
+        <a class="servings">
+          <img src="SVGs/icon-cook-time.svg">Cook: ${recipie.cook} min
+        </a>
+      </div>
+      <div >
+        <a class="View-btn js-view-recipie-btn" data-recipie-id= "${recipie.Id}">View Recipie</a>
+      </div>
+    </div>
+    `;
+  });
+  const renderRandomHTML = document.querySelector('.js-random-recipies').innerHTML = randomHTML
   
+  const viewRecipie = document.querySelectorAll('.js-view-recipie-btn').forEach((button) => {
+  button.addEventListener('click', () => {
+    const recipieId = button.dataset.recipieId;
+      const selectedRecipie = recipies.find(recipie => recipie.Id === recipieId);
+      localStorage.setItem('viewRecipie', JSON.stringify(selectedRecipie))
+      window.location.href = `view-recipie.html?id=${recipieId}`
+  })
+});

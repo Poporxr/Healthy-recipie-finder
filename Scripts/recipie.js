@@ -223,7 +223,7 @@ recipies.forEach((recipie) => {
           </a>
         </div>
         <div >
-          <a class="View-btn js-view-recipie" data-recipie-id= "${recipie.Id}">View Recipie</a>
+          <a class="View-btn js-view-recipie-btn" data-recipie-id= "${recipie.Id}">View Recipie</a>
         </div>
     </div>
   `;
@@ -233,14 +233,17 @@ recipies.forEach((recipie) => {
 //console.log(recipiesHTML)
 
 
-const renderRecipiesHTML = document.querySelector ('.js-recipies').innerHTML = recipiesHTML;
+const renderRecipiesHTML = document.querySelector ('.js-recipies')
+if (renderRecipiesHTML) {
+  renderRecipiesHTML.innerHTML = recipiesHTML
+};
 
-const viewRecipie = document.querySelectorAll('.js-view-recipie').forEach((button) => {
+const viewRecipie = document.querySelectorAll('.js-view-recipie-btn').forEach((button) => {
   button.addEventListener('click', () => {
     const recipieId = button.dataset.recipieId;
       const selectedRecipie = recipies.find(recipie => recipie.Id === recipieId);
       localStorage.setItem('viewRecipie', JSON.stringify(selectedRecipie))
-      window.location.href = `view-recipie.html?=${recipieId}`
+      window.location.href = `view-recipie.html?id=${recipieId}`
   })
 });
 
