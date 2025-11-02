@@ -1,4 +1,4 @@
-import  {recipies } from './recipie.js'
+import  {recipies } from './recipie.js';
 
 
 /* LOADS savedRecipie FROM LOCAL STORAGE */ 
@@ -67,7 +67,7 @@ if (savedRecipie) {
       <div>
       
       <div>
-      <a class="view">Recipies <span class="view-span">/ ${recipie.name}</span></a>
+      <a class="view">Recipies <span class="view-span">/ ${recipie.name}.</span></a>
     </div>
     
     <div class="view-section">
@@ -110,7 +110,8 @@ if (savedRecipie) {
     `;
   
     
-    const renderViewRecipieHTML = document.querySelector('.js-view-recipie').innerHTML = viewRecipiesHTML;
+    const renderViewRecipieHTML = document.querySelector('.js-view-recipie');
+    renderViewRecipieHTML.innerHTML = viewRecipiesHTML;
 }
   const randomRecipies = getRandomRecipies(recipies, savedRecipie?.Id) 
  
@@ -142,9 +143,11 @@ if (savedRecipie) {
     </div>
     `;
   });
-  const renderRandomHTML = document.querySelector('.js-random-recipies').innerHTML = randomHTML
+  const renderRandomHTML = document.querySelector('.js-random-recipies');
+  renderRandomHTML.innerHTML = randomHTML
   
-  const viewRecipie = document.querySelectorAll('.js-view-recipie-btn').forEach((button) => {
+  const viewRecipie = document.querySelectorAll('.js-view-recipie-btn')
+  viewRecipie.forEach((button) => {
   button.addEventListener('click', () => {
     const recipieId = button.dataset.recipieId;
       const selectedRecipie = recipies.find(recipie => recipie.Id === recipieId);

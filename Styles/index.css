@@ -10,6 +10,18 @@ nav {
   font-size: 1.3rem;
   padding-top: 10px;
 }
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:visited {
+  color: inherit;
+}
+a:hover,
+a:active {
+  color: inherit;
+}
+
 p {
     display: block;
     margin-block-start: 1em;
@@ -261,16 +273,15 @@ hr {
   color: rgb(22, 58, 52);
   font-size: 2.8rem;
 }
- .foot-btn {
-
-    font-size: 1.3rem;
-    padding: 20px ;
-    background-color: #163a34;
-    color: white;
-    border-radius: 8px;
-    cursor: pointer;
-    text-decoration: none;
-  }
+.foot-btn {
+  font-size: 1.3rem;
+  padding: 20px ;
+  background-color: #163a34;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
 
 @media (max-width: 940px) {
   .hamburger-menu.active {
@@ -302,7 +313,7 @@ hr {
     width: 100%;
   }
   .four-left {
-    width: 95%;
+    width: 99%;
   }
   .four-right {
     width: 95%;
@@ -316,4 +327,27 @@ hr {
   .nav_button {
     display: none;
   }
+}
+@media (max-width: 480px) {
+.fuss {
+  grid-template-columns: 1fr;
+}
+.hero-image {
+  height: 300px;
+}
+.section-five {
+  padding: 2rem;
+}
+.four-left h2{
+  text-align: center;
+}
+.four-left p {
+  text-align: center;
+}
+.four-left {
+  padding: 5px;
+}
+.hero_title {
+  font-size: 2.5rem;
+}
 }

@@ -4,9 +4,9 @@ export const recipies = [
     image: "../Images/mediterranean-chickpea-salad-large.webp",
     name: "Mediterranean Chickpea Salad",
     description: "A refreshing, protein-packed salad tossed in a lemon-olive oil dressing",
-    servings: "2",
+    servings: "02",
     prep: "10",
-    cook:"0",
+    cook:"00",
     ingredients: [
       "1 can (400 g) chickpeas, drained & rinsed",
       "1 small cucumber, diced",
@@ -30,9 +30,9 @@ export const recipies = [
     image: "../Images/avocado-tomato-wholegrain-toast-large.webp",
     name: "Avocado & Tomato Wholegrain Toast",
     description: "A refreshing, protein-packed salad tossed in a lemon-olive oil dressing",
-    servings: "1",
-    prep: "5",
-    cook:"5",
+    servings: "01",
+    prep: "05",
+    cook:"05",
     ingredients: [
       "2 slices wholegrain bread",
       "1 ripe avocado",
@@ -53,8 +53,8 @@ export const recipies = [
     image: "../Images/salmon-asparagus-large.webp",
     name: "One-Pan Lemon Garlic Salmon with As",
     description: "A 15-minute weeknight dinner of flaky salmon and tender asparagus.",
-    servings: "2",
-    prep: "5",
+    servings: "02",
+    prep: "05",
     cook:"12",
     ingredients: [
       "2 salmon fillets (125 g each)",
@@ -77,7 +77,7 @@ export const recipies = [
     image: "../Images/quinoa-veggie-bowl-large.webp",
     name: "Quinoa Veggie Power Bowl",
     description: "A balanced bowl of fluffy quinoa, roasted veggies and healthy fats",
-    servings: "2",
+    servings: "02",
     prep: "10",
     cook:"15",
     ingredients: [
@@ -103,7 +103,7 @@ export const recipies = [
     image: "../Images/sweet-potato-tacos-large.webp",
     name: "Sweet Potato Black Bean Tacos",
     description: "Smoky roasted sweet potatoes and black beans tucked into warm tortillas.",
-    servings: "3",
+    servings: "03",
     prep: "10",
     cook:"15",
     ingredients: [
@@ -129,9 +129,9 @@ export const recipies = [
     image: "../Images/greek-yogurt-large.webp",
     name: "Greek Yogurt Berry Parfait",
     description: "Layers of creamy yogurt, fresh berries and crunchy oats for a high-protein snack.",
-    servings: "1",
-    prep: "5",
-    cook:"0",
+    servings: "01",
+    prep: "05",
+    cook:"00",
     ingredients: [
       "1 cup plain Greek yogurt",
       "1/2 cup mixed fresh berries",
@@ -150,7 +150,7 @@ export const recipies = [
     image: "../Images/lentil-soup-large.webp",
     name: "Lentil & Spinach Soup",
     description: "A hearty 30-minute soup rich in plant protein and iron.",
-    servings: "4",
+    servings: "04",
     prep: "10",
     cook:"20",
     ingredients: [
@@ -179,8 +179,8 @@ export const recipies = [
     image: "../Images/banana-pancakes-large.webp",
     name: "Banana Oat Pancakes",
     description: "Flour-free pancakes sweetened naturally with ripe bananas",
-    servings: "2",
-    prep: "5",
+    servings: "02",
+    prep: "05",
     cook:"10",
     ingredients: [
       "2 ripe bananas",
@@ -198,7 +198,7 @@ export const recipies = [
       "Serve with fresh fruit."
     ]
   }
-]
+];
 
 /*Generating the recipies with js*/
 let recipiesHTML = '';
@@ -223,7 +223,7 @@ recipies.forEach((recipie) => {
           </a>
         </div>
         <div >
-          <a class="View-btn js-view-recipie-btn" data-recipie-id= "${recipie.Id}">View Recipie</a>
+          <button class="View-btn js-view-recipie-btn" data-recipie-id= "${recipie.Id}">View Recipie</button>
         </div>
     </div>
   `;
@@ -238,7 +238,8 @@ if (renderRecipiesHTML) {
   renderRecipiesHTML.innerHTML = recipiesHTML
 };
 
-const viewRecipie = document.querySelectorAll('.js-view-recipie-btn').forEach((button) => {
+const viewRecipie = document.querySelectorAll('.js-view-recipie-btn');
+viewRecipie.forEach((button) => {
   button.addEventListener('click', () => {
     const recipieId = button.dataset.recipieId;
       const selectedRecipie = recipies.find(recipie => recipie.Id === recipieId);

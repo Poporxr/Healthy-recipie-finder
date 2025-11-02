@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-copatible">
+    <meta name="viewport" content="width = device-width, initial-scale=1.0">
     <link rel="stylesheet" href="Styles/recipie.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +22,20 @@
         <a href="recipie.html" class="active">Recipies</a>
       </div>
       <div class="right_nav">
-        <a class="nav_button" href="recipie.html">Browse Recipies</a>
+        <a class="nav_button" href="recipie.html">
+          Browse Recipies
+        </a>
+        <a class="hamburger-icon">
+          <img class="hamburger" src="SVGs/icon-hamburger-menu.svg">
+            <section class="hamburger-menu">
+              <div class="menu-options">
+                    <a href="index.html" class="tab-menu">Home</a>
+                    <a href="about.html" class="tab-menu">About</a>
+                    <a href="recipie.html" class="tab-menu">Recipies</a>
+                    <a href="recipie.html" class="btn-menu">Browse recipes</a>
+                  </div>
+            </section>
+        </a>
       </div>
     </nav>
     <section class="hero_section">
@@ -52,6 +68,7 @@
         </a>
       </div>
   </footer>
+  <script src="Scripts/index.js"></script>
   <script type="module" src="Scripts/recipie.js"></script>
   </body>
 </html>
