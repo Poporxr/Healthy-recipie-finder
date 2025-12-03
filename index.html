@@ -1,132 +1,155 @@
 <!DOCTYPE html>
-<html>
-  <head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-copatible">
-    <meta name="viewport" content="width = device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Martian+Mono:wght@100..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="Styles/index.css">
-    <title>Recipe Finder | Popor Ltd</title>
-  </head>
-  <body>
-    <nav>
-      <div class="left_nav">
-        <a href="index.html">
-          <img src="SVGs/logo.svg">
-        </a>
-        
-      </div>
-      <div class="mid_nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About</a>
-        <a href="recipie.html">Recipies</a>
-      </div>
-      <div class="right_nav">
-        <a href="recipie.html" class="nav_button">Browse Recipies</a>
-        <a class="hamburger-icon">
-          <img class="hamburger" src="SVGs/icon-hamburger-menu.svg">
-    <section class="hamburger-menu">
-      <div class="menu-options">
-            <a href="index.html" class="tab-menu">Home</a>
-            <a href="about.html" class="tab-menu">About</a>
-            <a href="recipie.html" class="tab-menu">Recipies</a>
-            <a href="recipie.html" class="btn-menu">Browse recipes</a>
-          </div>
-    </section>
-        </a>
-      </div>
-    </nav>
-    <section class="hero_section">
-      <div class="hero_inner">
-        <h1 class="hero_title">
-          Healthy meals, zero fuss
-        </h1>
-      <p class="hero_text">
-        Discover eight quick, whole-food recipes that you can cook tonight <br>—no processed junk, no guesswork.
-      </p>
-      <a class="start-btn">Start exploring</a>
-      </div>
-    </section>
-
-    <section class="hero-two">
-      <div class="hero-image_ctn">
-        <img class="hero-image" src="Images/image-home-hero-lmg.webp">
-      </div>
-    </section>
-    
-    <section class="hero-three">
-      <h2>What you'll get</h2>
-      <div class="fuss">
-        <div class="fuss-div">
-          <a>
-            <img src="SVGs/icon-whole-food-recipes.svg"></a>
-            <h1>Whole-food recipes</h1>
-            <p>Each dish uses everyday, unprocessed ingredients.</p>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Accessories</title>
+    <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="#">TechCo</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+                <input type="text" placeholder="Search products...">
+                <button>Search</button>
+            </div>
+            <div class="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
-        <div class="fuss-div">
-          <a>
-            <img src="SVGs/icon-minimum-fuss.svg"></a>
-            <h1>Minimum fuss</h1>
-            <p>All recipes are designed to make eating healthy quick and easy.
-            </p>
-        </div>
-        <div class="fuss-div">
-          <a>
-            <img src="SVGs/icon-search-in-seconds.svg">
-          </a>
-          <h1>Search in seconds</h1>
-          <p>Filter by name or ingredient and jump straight to the recipe you need</p>
-        </div>
-        
-      </div>
-      <hr>
-    </section>
+    </header>
 
-    <section >
-      <div class="section-four">
-        <div class="four-left">
-        <h2>Built for real life.</h2>
-        <p>
-          Cooking shouldn't be complicated. These recipes come in under 30 minutes of active time, fit busy schedules, and taste good enough to repeat.
-        </p>
-        <p>
-          Whether you're new to the kitchen or just need fresh ideas, we've got you covered.
-        </p>
-      </div>
-      <div class="four-right">
-        <img src="Images/image-home-real-life-large.webp">
-      </div>
-      </div>
-      <hr>
-    </section>
+    <main>
+        <section class="hero">
+            <div class="carousel">
+                <div class="slide">
+                    <img src="Images/banner1.jpg" alt="Featured Product 1">
+                    <div class="hero-text">
+                        <h2>Latest Gadgets</h2>
+                        <p>Check out our latest collection of tech accessories.</p>
+                        <a href="#" class="btn">Shop Now</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="Images/banner2.jpg" alt="Featured Product 2">
+                    <div class="hero-text">
+                        <h2>Exclusive Deals</h2>
+                        <p>Get the best deals on the latest tech accessories.</p>
+                        <a href="#" class="btn">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+        </section>
 
-    <section class="section-five">
-      <h2>Ready to cook smarter?</h2>
-      <p>
-        Hit the button, pick a recipe, and get dinner on the table fast.
-      </p>
-      <a href="recipie.html" class="foot-btn">
-        Browse Recipies
-      </a>
-    </section>
-     
-    <footer class="base">
-      <div class="footer-text">Dev... by Popor ltd.</div>
-      <div class="social-icons">
-        <a href="#">
-          <img src="SVGs/icon-instagram.svg">
-        </a>
-        <a href="#">
-          <img src="SVGs/icon-bluesky.svg">
-        </a>
-        <a href="#">
-          <img src="SVGs/icon-tiktok.svg">
-        </a>
-      </div>
+        <section class="categories">
+            <div class="container">
+                <h2>Categories</h2>
+                <div class="category-list">
+                    <button class="btn filter-btn" data-category="all">All</button>
+                    <button class="btn filter-btn" data-category="headphones">Headphones</button>
+                    <button class="btn filter-btn" data-category="chargers">Chargers</button>
+                    <button class="btn filter-btn" data-category="cases">Phone Cases</button>
+                    <button class="btn filter-btn" data-category="smartwatches">Smartwatches</button>
+                    </div>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="container">
+                <h2>Featured Products</h2>
+                <div class="product-grid">
+                    <div class="product-card" data-category="headphones">
+                        <img src="Images/product1.jpg" alt="Product 1">
+                        <h3>Headphones</h3>
+                        <p>$99.99</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card" data-category="chargers">
+                        <img src="Images/product2.jpg" alt="Product 2">
+                        <h3>Charger</h3>
+                        <p>$29.99</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card" data-category="cases">
+                        <img src="Images/product3.jpg" alt="Product 3">
+                        <h3>Phone Case</h3>
+                        <p>$19.99</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card" data-category="smartwatches">
+                        <img src="Images/product4.jpg" alt="Product 4">
+                        <h3>Smartwatch</h3>
+                        <p>$199.99</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="filters-sorting">
+            <div class="container">
+                <div class="filters">
+                </div>
+                <div class="sorting">
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <h2>Subscribe to our Newsletter</h2>
+                <form>
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonial-list">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Terms & Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="social-media">
+            </div>
+            <div class="payment-methods">
+            </div>
+        </div>
     </footer>
 
-    <script src="Scripts/index.js"></script>
-  </body>
+    <script src="Scripts/script.js"></script>
+</body>
 </html>
